@@ -1,0 +1,27 @@
+[
+ {
+  "solicitante": "Marina Lopes",
+  "empresa": "Padaria Estrela (fictícia)",
+  "texto": "Bom dia, não consigo emitir a nota, aparece uma rejeição vermelha e o cliente está esperando no balcão."
+ },
+ {
+  "solicitante": "João Pedro",
+  "empresa": "Oficina Três Irmãos (fictícia)",
+  "texto": "Meu sistema travou na tela de vendas e ninguém consegue usar. Já fechei e abri."
+ },
+ {
+  "solicitante": "Renata Dias",
+  "empresa": "Clínica Vida Leve (fictícia)",
+  "texto": "Gostaria de saber como faço para pedir as férias de uma funcionária."
+ },
+ {
+  "solicitante": "Carlos Souza",
+  "empresa": "Mercado do Bairro (fictício)",
+  "texto": "Paguei o boleto da mensalidade anteontem e ainda aparece em aberto no portal."
+ },
+ {
+  "solicitante": "Aline Prado",
+  "empresa": "Ateliê Aline (fictício)",
+  "texto": "Vocês fazem registro de marca? Queria proteger o nome da loja."
+ }
+]

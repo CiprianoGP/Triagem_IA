@@ -1,0 +1,58 @@
+erDiagram
+    usuario ||--o{ chamado : revisa
+    chamado ||--o{ chamado_fonte : consultou
+    documento ||--|{ trecho : contem
+    usuario {
+        int id PK
+        string nome
+        string email UK
+        string senha_hash
+    }
+    chamado {
+        int id PK
+        string solicitante
+        string empresa
+        text texto
+        string situacao
+        string area_ia
+        string urgencia_ia
+        text resposta_ia
+        string area
+        string urgencia
+        text resposta_final
+        boolean editada
+        int revisado_por FK
+    }
+    chamado_fonte {
+        int chamado_id PK, FK
+        int posicao PK
+        string codigo
+        string titulo
+        text texto
+        float semelhanca
+        boolean citada
+    }
+    documento {
+        int id PK
+        string codigo UK
+        string tipo
+        string titulo
+        string area
+    }
+    trecho {
+        int id PK
+        int documento_id FK
+        int ordem
+        text texto
+        json vetor
+        string modelo_vetor
+    }
+    avaliacao {
+        int id PK
+        string provedor
+        string modelo_chat
+        string modelo_embed
+        int total
+        json resumo
+        json detalhes
+    }

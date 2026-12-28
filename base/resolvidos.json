@@ -1,0 +1,65 @@
+[
+ {
+  "codigo": "res-001",
+  "area": "fiscal",
+  "titulo": "Nota rejeitada por inscrição estadual do destinatário",
+  "problema": "Nota não sai, rejeição falando da inscrição estadual do cliente.",
+  "solucao": "A inscrição estadual no cadastro do cliente estava errada. Corrigimos em Cadastros > Clientes e reenviamos a mesma nota."
+ },
+ {
+  "codigo": "res-002",
+  "area": "fiscal",
+  "titulo": "Guia de imposto vencida",
+  "problema": "Perdi o prazo da guia de imposto e preciso de uma nova.",
+  "solucao": "Não pague a guia antiga. A equipe fiscal gera uma guia atualizada com os acréscimos e publica no Portal Aurora em Fiscal > Guias."
+ },
+ {
+  "codigo": "res-003",
+  "area": "financeiro",
+  "titulo": "Cobrança em duplicidade na mensalidade",
+  "problema": "Recebi dois boletos da mensalidade no mesmo mês.",
+  "solucao": "Um deles era de reemissão. Cancelamos o boleto antigo; pague só o de vencimento mais recente."
+ },
+ {
+  "codigo": "res-004",
+  "area": "financeiro",
+  "titulo": "Extrato OFX recusado",
+  "problema": "O portal recusa o arquivo do extrato.",
+  "solucao": "O arquivo estava em PDF renomeado. No site do banco, escolha exportar extrato no formato OFX e envie esse arquivo."
+ },
+ {
+  "codigo": "res-005",
+  "area": "folha",
+  "titulo": "Rescisão de funcionário",
+  "problema": "Vamos desligar um funcionário, o que precisa mandar?",
+  "solucao": "Envie a data do desligamento, o tipo de aviso e quem pediu a saída, em Folha > Rescisão, assim que a decisão for tomada. A equipe devolve o cálculo antes do pagamento."
+ },
+ {
+  "codigo": "res-006",
+  "area": "folha",
+  "titulo": "Vale-transporte de funcionário novo",
+  "problema": "Como incluir o vale-transporte de quem acabou de entrar?",
+  "solucao": "Preencha a opção de vale-transporte em Folha > Benefícios com o trajeto e o valor diário. Entra na próxima folha."
+ },
+ {
+  "codigo": "res-007",
+  "area": "suporte",
+  "titulo": "Erro 500 ao abrir relatórios",
+  "problema": "Aparece erro 500 quando tento gerar relatório.",
+  "solucao": "O período escolhido era grande demais. Gere um mês de cada vez; para o ano inteiro, o suporte exporta o arquivo."
+ },
+ {
+  "codigo": "res-008",
+  "area": "suporte",
+  "titulo": "Tela branca depois da atualização",
+  "problema": "O sistema abre uma tela branca desde hoje cedo.",
+  "solucao": "O navegador guardou a versão antiga. Pressione Ctrl+F5 para recarregar a página ignorando o cache."
+ },
+ {
+  "codigo": "res-009",
+  "area": "contabil",
+  "titulo": "Comprovante de rendimentos dos sócios",
+  "problema": "Preciso do comprovante de rendimentos dos sócios para o banco.",
+  "solucao": "O comprovante assinado pelo contador é emitido em até 3 dias úteis. Peça em Contábil > Relatórios informando o período."
+ }
+]

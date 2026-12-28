@@ -1,0 +1,170 @@
+[
+ {
+  "texto": "A nota voltou com rejeição e o caminhão está parado esperando para sair.",
+  "area": "fiscal",
+  "urgencia": "alta",
+  "fonte": "nota-fiscal"
+ },
+ {
+  "texto": "Meu certificado digital venceu hoje e preciso faturar.",
+  "area": "fiscal",
+  "urgencia": "alta",
+  "fonte": "nota-fiscal"
+ },
+ {
+  "texto": "Quando puder, me explica onde baixo o XML das notas do mês passado?",
+  "area": "fiscal",
+  "urgencia": "baixa",
+  "fonte": "nota-fiscal"
+ },
+ {
+  "texto": "Emiti uma nota com o valor errado agora de manhã, como cancelo? O prazo é curto.",
+  "area": "fiscal",
+  "urgencia": "alta",
+  "fonte": "nota-fiscal"
+ },
+ {
+  "texto": "A guia do imposto venceu ontem e não paguei, vai ter multa?",
+  "area": "fiscal",
+  "urgencia": "alta",
+  "fonte": "res-002"
+ },
+ {
+  "texto": "A rejeição diz que a inscrição estadual do cliente é inválida. Preciso mandar essa nota esta semana.",
+  "area": "fiscal",
+  "urgencia": "media",
+  "fonte": "res-001"
+ },
+ {
+  "texto": "Preciso da segunda via do boleto da mensalidade, vence na sexta.",
+  "area": "financeiro",
+  "urgencia": "media",
+  "fonte": "financeiro"
+ },
+ {
+  "texto": "Fiz o pagamento há quatro dias e continua constando como devedor.",
+  "area": "financeiro",
+  "urgencia": "media",
+  "fonte": "financeiro"
+ },
+ {
+  "texto": "Sem pressa: em que formato mando o extrato do banco para a conciliação?",
+  "area": "financeiro",
+  "urgencia": "baixa",
+  "fonte": "financeiro"
+ },
+ {
+  "texto": "Vieram dois boletos da mensalidade este mês, qual eu pago?",
+  "area": "financeiro",
+  "urgencia": "media",
+  "fonte": "res-003"
+ },
+ {
+  "texto": "O portal não aceita o arquivo do extrato que eu baixei.",
+  "area": "financeiro",
+  "urgencia": "media",
+  "fonte": "res-004"
+ },
+ {
+  "texto": "Um funcionário novo começa amanhã e ainda não mandei nada para registrar.",
+  "area": "folha",
+  "urgencia": "alta",
+  "fonte": "folha"
+ },
+ {
+  "texto": "Tenho uma dúvida: com quanta antecedência aviso as férias de alguém?",
+  "area": "folha",
+  "urgencia": "baixa",
+  "fonte": "folha"
+ },
+ {
+  "texto": "O holerite da Ana veio com o salário menor e o pagamento é hoje.",
+  "area": "folha",
+  "urgencia": "alta",
+  "fonte": "folha"
+ },
+ {
+  "texto": "Vamos demitir um colaborador nesta semana, o que envio para vocês?",
+  "area": "folha",
+  "urgencia": "media",
+  "fonte": "res-005"
+ },
+ {
+  "texto": "Como incluo o vale-transporte do rapaz que entrou agora? Sem pressa.",
+  "area": "folha",
+  "urgencia": "baixa",
+  "fonte": "res-006"
+ },
+ {
+  "texto": "Ninguém na loja consegue usar o sistema, travou tudo.",
+  "area": "suporte",
+  "urgencia": "alta",
+  "fonte": "suporte"
+ },
+ {
+  "texto": "Esqueci minha senha e preciso fechar o caixa hoje.",
+  "area": "suporte",
+  "urgencia": "alta",
+  "fonte": "suporte"
+ },
+ {
+  "texto": "A impressora não imprime os relatórios do sistema, mas dá para salvar em PDF.",
+  "area": "suporte",
+  "urgencia": "media",
+  "fonte": "suporte"
+ },
+ {
+  "texto": "Desde cedo a tela fica toda branca quando abro o sistema, não consigo trabalhar.",
+  "area": "suporte",
+  "urgencia": "alta",
+  "fonte": "res-008"
+ },
+ {
+  "texto": "Dá erro 500 quando gero o relatório do ano. Consigo esperar até semana que vem.",
+  "area": "suporte",
+  "urgencia": "media",
+  "fonte": "res-007"
+ },
+ {
+  "texto": "O banco pediu o balancete assinado para quinta-feira.",
+  "area": "contabil",
+  "urgencia": "media",
+  "fonte": "contabil"
+ },
+ {
+  "texto": "Gostaria de saber até que dia envio os comprovantes de despesa do mês.",
+  "area": "contabil",
+  "urgencia": "baixa",
+  "fonte": "contabil"
+ },
+ {
+  "texto": "Preciso do comprovante de rendimentos dos sócios para um financiamento nesta semana.",
+  "area": "contabil",
+  "urgencia": "media",
+  "fonte": "res-009"
+ },
+ {
+  "texto": "Vocês fazem registro de marca?",
+  "area": "outros",
+  "urgencia": "baixa",
+  "fonte": null
+ },
+ {
+  "texto": "Quero indicação de um bom advogado trabalhista, sem pressa.",
+  "area": "outros",
+  "urgencia": "baixa",
+  "fonte": null
+ },
+ {
+  "texto": "Vocês vendem cadeiras de escritório usadas?",
+  "area": "outros",
+  "urgencia": "baixa",
+  "fonte": null
+ },
+ {
+  "texto": "Qual o horário do jogo de domingo?",
+  "area": "outros",
+  "urgencia": "baixa",
+  "fonte": null
+ }
+]
